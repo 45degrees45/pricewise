@@ -1,8 +1,7 @@
 {
-  "updated": "3 Dec 2026",
-  "updated_iso": "2026-12-03T04:25:22.753339+05:30",
+  "updated": "4 Dec 2026",
+  "updated_iso": "2026-12-04T07:39:17.276590+05:30",
   "sources": [
-    "VFPCK",
     "todaypricerates"
   ],
   "items": [
@@ -18,9 +17,9 @@
       "avoid_above": 50,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 50,
-      "change_pct": 10.0,
-      "trend": "up"
+      "prev_wholesale": 55,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "onion_big",
@@ -34,9 +33,9 @@
       "avoid_above": 82,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 58,
-      "change_pct": -6.9,
-      "trend": "down"
+      "prev_wholesale": 54,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "shallot",
@@ -98,9 +97,9 @@
       "avoid_above": 48,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 24,
-      "change_pct": -8.3,
-      "trend": "down"
+      "prev_wholesale": 22,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "ladies_finger",
@@ -130,9 +129,9 @@
       "avoid_above": 56,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 65,
-      "change_pct": 7.7,
-      "trend": "up"
+      "prev_wholesale": 70,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "brinjal_big",
@@ -466,9 +465,9 @@
       "avoid_above": 26,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 70,
-      "change_pct": 2.9,
-      "trend": "up"
+      "prev_wholesale": 72,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "sweet_potato",
@@ -546,9 +545,9 @@
       "avoid_above": 90,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 40,
-      "change_pct": 12.5,
-      "trend": "up"
+      "prev_wholesale": 45,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "kudampuli",

@@ -1,7 +1,8 @@
 {
-  "updated": "10 Dec 2026",
-  "updated_iso": "2026-12-10T21:03:25.550213+05:30",
+  "updated": "11 Dec 2026",
+  "updated_iso": "2026-12-11T22:10:25.488109+05:30",
   "sources": [
+    "VFPCK",
     "todaypricerates"
   ],
   "items": [
@@ -75,15 +76,15 @@
       "malayalam": "പച്ചമുളക്",
       "category": "Daily Vegetables",
       "keywords": "green chilli mulaku pachamilagu",
-      "wholesale": 74,
+      "wholesale": 86,
       "retail_low": 67,
       "retail_high": 80,
       "avoid_above": 99,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 74,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": 16.2,
+      "trend": "up"
     },
     {
       "id": "cucumber",
@@ -91,15 +92,15 @@
       "malayalam": "വെള്ളരിക്ക",
       "category": "Daily Vegetables",
       "keywords": "cucumber vellarikka",
-      "wholesale": 26,
+      "wholesale": 22,
       "retail_low": 30,
       "retail_high": 36,
       "avoid_above": 45,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 26,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": -15.4,
+      "trend": "down"
     },
     {
       "id": "ladies_finger",
@@ -235,15 +236,15 @@
       "malayalam": "മത്തൻ",
       "category": "Daily Vegetables",
       "keywords": "pumpkin mathan",
-      "wholesale": 30,
+      "wholesale": 34,
       "retail_low": 23,
       "retail_high": 28,
       "avoid_above": 34,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 30,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": 13.3,
+      "trend": "up"
     },
     {
       "id": "cabbage",
@@ -347,15 +348,15 @@
       "malayalam": "മുരിങ്ങക്ക",
       "category": "Daily Vegetables",
       "keywords": "drumstick muringakka",
-      "wholesale": 180,
+      "wholesale": 150,
       "retail_low": 68,
       "retail_high": 81,
       "avoid_above": 101,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 180,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": -16.7,
+      "trend": "down"
     },
     {
       "id": "ivy_gourd",
@@ -443,15 +444,15 @@
       "malayalam": "ചേന",
       "category": "Kerala Specials",
       "keywords": "elephant yam chena suran",
-      "wholesale": 50,
+      "wholesale": 55,
       "retail_low": 43,
       "retail_high": 51,
       "avoid_above": 64,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 50,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": 10.0,
+      "trend": "up"
     },
     {
       "id": "colocasia",
@@ -507,15 +508,15 @@
       "malayalam": "ഏത്തക്ക / നേന്ത്രക്കായ",
       "category": "Kerala Specials",
       "keywords": "raw banana plantain ethakka nenthrakaya vazhakka",
-      "wholesale": 54,
+      "wholesale": 58,
       "retail_low": 10,
       "retail_high": 12,
       "avoid_above": 16,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 54,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": 7.4,
+      "trend": "up"
     },
     {
       "id": "banana_flower",
@@ -587,15 +588,15 @@
       "malayalam": "ചീര",
       "category": "Leafy Greens",
       "keywords": "spinach cheera amaranth",
-      "wholesale": 42,
+      "wholesale": 40,
       "retail_low": 9,
       "retail_high": 11,
       "avoid_above": 14,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 42,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": -4.8,
+      "trend": "down"
     },
     {
       "id": "curry_leaves",

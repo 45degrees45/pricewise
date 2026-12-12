@@ -1,6 +1,6 @@
 {
-  "updated": "11 Dec 2026",
-  "updated_iso": "2026-12-11T22:10:25.488109+05:30",
+  "updated": "12 Dec 2026",
+  "updated_iso": "2026-12-12T21:13:18.535228+05:30",
   "sources": [
     "VFPCK",
     "todaypricerates"
@@ -82,9 +82,9 @@
       "avoid_above": 99,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 74,
-      "change_pct": 16.2,
-      "trend": "up"
+      "prev_wholesale": 86,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "cucumber",
@@ -98,9 +98,9 @@
       "avoid_above": 45,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 26,
-      "change_pct": -15.4,
-      "trend": "down"
+      "prev_wholesale": 22,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "ladies_finger",
@@ -242,9 +242,9 @@
       "avoid_above": 34,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 30,
-      "change_pct": 13.3,
-      "trend": "up"
+      "prev_wholesale": 34,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "cabbage",
@@ -354,9 +354,9 @@
       "avoid_above": 101,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 180,
-      "change_pct": -16.7,
-      "trend": "down"
+      "prev_wholesale": 150,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "ivy_gourd",
@@ -450,9 +450,9 @@
       "avoid_above": 64,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 50,
-      "change_pct": 10.0,
-      "trend": "up"
+      "prev_wholesale": 55,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "colocasia",
@@ -514,9 +514,9 @@
       "avoid_above": 16,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 54,
-      "change_pct": 7.4,
-      "trend": "up"
+      "prev_wholesale": 58,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "banana_flower",
@@ -594,9 +594,9 @@
       "avoid_above": 14,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 42,
-      "change_pct": -4.8,
-      "trend": "down"
+      "prev_wholesale": 40,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "curry_leaves",

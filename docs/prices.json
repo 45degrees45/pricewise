@@ -1,8 +1,7 @@
 {
   "updated": "16 Dec 2026",
-  "updated_iso": "2026-12-16T02:01:22.977104+05:30",
+  "updated_iso": "2026-12-16T18:07:09.736700+05:30",
   "sources": [
-    "VFPCK",
     "todaypricerates"
   ],
   "items": [
@@ -18,9 +17,9 @@
       "avoid_above": 51,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 50,
-      "change_pct": 10.0,
-      "trend": "up"
+      "prev_wholesale": 55,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "onion_big",
@@ -98,9 +97,9 @@
       "avoid_above": 45,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 22,
-      "change_pct": 18.2,
-      "trend": "up"
+      "prev_wholesale": 26,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "ladies_finger",
@@ -178,9 +177,9 @@
       "avoid_above": 57,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 35,
-      "change_pct": -25.7,
-      "trend": "down"
+      "prev_wholesale": 26,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "bottle_gourd",
@@ -258,9 +257,9 @@
       "avoid_above": 45,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 40,
-      "change_pct": 12.5,
-      "trend": "up"
+      "prev_wholesale": 45,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "cauliflower",
@@ -290,9 +289,9 @@
       "avoid_above": 60,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 50,
-      "change_pct": 40.0,
-      "trend": "up"
+      "prev_wholesale": 70,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "beetroot",
@@ -338,9 +337,9 @@
       "avoid_above": 99,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 45,
-      "change_pct": 22.2,
-      "trend": "up"
+      "prev_wholesale": 55,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "drumstick",
@@ -354,9 +353,9 @@
       "avoid_above": 101,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 150,
-      "change_pct": 6.7,
-      "trend": "up"
+      "prev_wholesale": 160,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "ivy_gourd",
@@ -450,9 +449,9 @@
       "avoid_above": 64,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 55,
-      "change_pct": -9.1,
-      "trend": "down"
+      "prev_wholesale": 50,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "colocasia",
@@ -514,9 +513,9 @@
       "avoid_above": 16,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 58,
-      "change_pct": 29.3,
-      "trend": "up"
+      "prev_wholesale": 75,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "banana_flower",
@@ -546,9 +545,9 @@
       "avoid_above": 90,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 50,
-      "change_pct": 10.0,
-      "trend": "up"
+      "prev_wholesale": 55,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "kudampuli",
@@ -594,9 +593,9 @@
       "avoid_above": 12,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 40,
-      "change_pct": 5.0,
-      "trend": "up"
+      "prev_wholesale": 42,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "curry_leaves",

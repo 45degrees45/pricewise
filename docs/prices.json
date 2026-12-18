@@ -1,7 +1,8 @@
 {
-  "updated": "17 Dec 2026",
-  "updated_iso": "2026-12-17T12:58:04.756024+05:30",
+  "updated": "18 Dec 2026",
+  "updated_iso": "2026-12-18T12:21:40.730365+05:30",
   "sources": [
+    "VFPCK",
     "todaypricerates"
   ],
   "items": [
@@ -11,15 +12,15 @@
       "malayalam": "തക്കാളി",
       "category": "Daily Vegetables",
       "keywords": "tomato takkali",
-      "wholesale": 55,
+      "wholesale": 60,
       "retail_low": 35,
       "retail_high": 41,
       "avoid_above": 51,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 55,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": 9.1,
+      "trend": "up"
     },
     {
       "id": "onion_big",
@@ -75,15 +76,15 @@
       "malayalam": "പച്ചമുളക്",
       "category": "Daily Vegetables",
       "keywords": "green chilli mulaku pachamilagu",
-      "wholesale": 86,
+      "wholesale": 72,
       "retail_low": 70,
       "retail_high": 84,
       "avoid_above": 104,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 86,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": -16.3,
+      "trend": "down"
     },
     {
       "id": "cucumber",
@@ -91,15 +92,15 @@
       "malayalam": "വെള്ളരിക്ക",
       "category": "Daily Vegetables",
       "keywords": "cucumber vellarikka",
-      "wholesale": 26,
+      "wholesale": 30,
       "retail_low": 30,
       "retail_high": 36,
       "avoid_above": 45,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 26,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": 15.4,
+      "trend": "up"
     },
     {
       "id": "ladies_finger",
@@ -123,15 +124,15 @@
       "malayalam": "വഴുതനങ്ങ",
       "category": "Daily Vegetables",
       "keywords": "brinjal eggplant vazhuthananga",
-      "wholesale": 60,
+      "wholesale": 55,
       "retail_low": 41,
       "retail_high": 49,
       "avoid_above": 60,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 60,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": -8.3,
+      "trend": "down"
     },
     {
       "id": "brinjal_big",
@@ -283,15 +284,15 @@
       "malayalam": "കാരറ്റ്",
       "category": "Daily Vegetables",
       "keywords": "carrot karot",
-      "wholesale": 70,
+      "wholesale": 65,
       "retail_low": 41,
       "retail_high": 49,
       "avoid_above": 60,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 70,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": -7.1,
+      "trend": "down"
     },
     {
       "id": "beetroot",
@@ -411,15 +412,15 @@
       "malayalam": "കപ്പ / മരച്ചീനി",
       "category": "Kerala Specials",
       "keywords": "tapioca kappa cassava maricheeni",
-      "wholesale": 40,
+      "wholesale": 38,
       "retail_low": 38,
       "retail_high": 45,
       "avoid_above": 55,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 40,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": -5.0,
+      "trend": "down"
     },
     {
       "id": "koorkka",
@@ -539,15 +540,15 @@
       "malayalam": "പയർ",
       "category": "Kerala Specials",
       "keywords": "cowpea long beans payar thatta",
-      "wholesale": 55,
+      "wholesale": 60,
       "retail_low": 65,
       "retail_high": 75,
       "avoid_above": 90,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 55,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": 9.1,
+      "trend": "up"
     },
     {
       "id": "kudampuli",

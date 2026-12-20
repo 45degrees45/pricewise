@@ -1,8 +1,7 @@
 {
-  "updated": "19 Dec 2026",
-  "updated_iso": "2026-12-19T12:04:47.948531+05:30",
+  "updated": "20 Dec 2026",
+  "updated_iso": "2026-12-20T12:13:58.381752+05:30",
   "sources": [
-    "VFPCK",
     "todaypricerates"
   ],
   "items": [
@@ -82,9 +81,9 @@
       "avoid_above": 104,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 72,
-      "change_pct": 8.3,
-      "trend": "up"
+      "prev_wholesale": 78,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "cucumber",
@@ -98,9 +97,9 @@
       "avoid_above": 45,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 30,
-      "change_pct": -6.7,
-      "trend": "down"
+      "prev_wholesale": 28,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "ladies_finger",
@@ -130,9 +129,9 @@
       "avoid_above": 60,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 55,
-      "change_pct": -9.1,
-      "trend": "down"
+      "prev_wholesale": 50,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "brinjal_big",
@@ -178,9 +177,9 @@
       "avoid_above": 57,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 26,
-      "change_pct": 23.1,
-      "trend": "up"
+      "prev_wholesale": 32,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "bottle_gourd",
@@ -290,9 +289,9 @@
       "avoid_above": 60,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 65,
-      "change_pct": -15.4,
-      "trend": "down"
+      "prev_wholesale": 55,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "beetroot",
@@ -514,9 +513,9 @@
       "avoid_above": 16,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 75,
-      "change_pct": -13.3,
-      "trend": "down"
+      "prev_wholesale": 65,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "banana_flower",
@@ -546,9 +545,9 @@
       "avoid_above": 90,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 60,
-      "change_pct": -16.7,
-      "trend": "down"
+      "prev_wholesale": 50,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "kudampuli",

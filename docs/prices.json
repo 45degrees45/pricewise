@@ -1,6 +1,6 @@
 {
-  "updated": "21 Dec 2026",
-  "updated_iso": "2026-12-21T12:58:51.622855+05:30",
+  "updated": "22 Dec 2026",
+  "updated_iso": "2026-12-22T13:10:14.335952+05:30",
   "sources": [
     "VFPCK",
     "todaypricerates"
@@ -18,9 +18,9 @@
       "avoid_above": 51,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 60,
-      "change_pct": -8.3,
-      "trend": "down"
+      "prev_wholesale": 55,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "onion_big",
@@ -82,9 +82,9 @@
       "avoid_above": 104,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 78,
-      "change_pct": -7.7,
-      "trend": "down"
+      "prev_wholesale": 72,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "cucumber",
@@ -178,9 +178,9 @@
       "avoid_above": 57,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 32,
-      "change_pct": 18.8,
-      "trend": "up"
+      "prev_wholesale": 38,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "bottle_gourd",
@@ -242,9 +242,9 @@
       "avoid_above": 33,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 34,
-      "change_pct": 2.9,
-      "trend": "up"
+      "prev_wholesale": 35,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "cabbage",
@@ -290,9 +290,9 @@
       "avoid_above": 60,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 55,
-      "change_pct": 9.1,
-      "trend": "up"
+      "prev_wholesale": 60,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "beetroot",
@@ -338,9 +338,9 @@
       "avoid_above": 99,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 55,
-      "change_pct": -9.1,
-      "trend": "down"
+      "prev_wholesale": 50,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "drumstick",
@@ -354,9 +354,9 @@
       "avoid_above": 101,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 160,
-      "change_pct": -6.2,
-      "trend": "down"
+      "prev_wholesale": 150,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "ivy_gourd",
@@ -450,9 +450,9 @@
       "avoid_above": 64,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 50,
-      "change_pct": -20.0,
-      "trend": "down"
+      "prev_wholesale": 40,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "colocasia",

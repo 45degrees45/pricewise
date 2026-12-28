@@ -1,7 +1,8 @@
 {
-  "updated": "27 Dec 2026",
-  "updated_iso": "2026-12-27T12:58:01.031879+05:30",
+  "updated": "28 Dec 2026",
+  "updated_iso": "2026-12-28T13:55:12.709489+05:30",
   "sources": [
+    "VFPCK",
     "todaypricerates"
   ],
   "items": [
@@ -11,15 +12,15 @@
       "malayalam": "തക്കാളി",
       "category": "Daily Vegetables",
       "keywords": "tomato takkali",
-      "wholesale": 55,
+      "wholesale": 46,
       "retail_low": 26,
       "retail_high": 31,
       "avoid_above": 39,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 55,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": -16.4,
+      "trend": "down"
     },
     {
       "id": "onion_big",
@@ -27,15 +28,15 @@
       "malayalam": "സവാള",
       "category": "Daily Vegetables",
       "keywords": "onion big savala savanna",
-      "wholesale": 54,
+      "wholesale": 38,
       "retail_low": 41,
       "retail_high": 49,
       "avoid_above": 60,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 54,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": -29.6,
+      "trend": "down"
     },
     {
       "id": "shallot",
@@ -59,15 +60,15 @@
       "malayalam": "ഉരുളക്കിഴങ്ങ്",
       "category": "Daily Vegetables",
       "keywords": "potato urulakizhangu",
-      "wholesale": 36,
+      "wholesale": 35,
       "retail_low": 32,
       "retail_high": 38,
       "avoid_above": 46,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 36,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": -2.8,
+      "trend": "down"
     },
     {
       "id": "green_chilli",
@@ -75,15 +76,15 @@
       "malayalam": "പച്ചമുളക്",
       "category": "Daily Vegetables",
       "keywords": "green chilli mulaku pachamilagu",
-      "wholesale": 72,
+      "wholesale": 80,
       "retail_low": 62,
       "retail_high": 74,
       "avoid_above": 91,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 72,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": 11.1,
+      "trend": "up"
     },
     {
       "id": "cucumber",
@@ -155,15 +156,15 @@
       "malayalam": "പാവക്ക",
       "category": "Daily Vegetables",
       "keywords": "bitter gourd karela pavakka",
-      "wholesale": 60,
+      "wholesale": 50,
       "retail_low": 43,
       "retail_high": 51,
       "avoid_above": 64,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 60,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": -16.7,
+      "trend": "down"
     },
     {
       "id": "snake_gourd",
@@ -171,15 +172,15 @@
       "malayalam": "പടവലങ്ങ",
       "category": "Daily Vegetables",
       "keywords": "snake gourd padavalanga",
-      "wholesale": 38,
+      "wholesale": 44,
       "retail_low": 36,
       "retail_high": 42,
       "avoid_above": 53,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 38,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": 15.8,
+      "trend": "up"
     },
     {
       "id": "bottle_gourd",
@@ -331,15 +332,15 @@
       "malayalam": "ഫ്രെഞ്ച് ബീൻസ്",
       "category": "Daily Vegetables",
       "keywords": "french beans beans frensh",
-      "wholesale": 50,
+      "wholesale": 45,
       "retail_low": 65,
       "retail_high": 78,
       "avoid_above": 96,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 50,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": -10.0,
+      "trend": "down"
     },
     {
       "id": "drumstick",
@@ -347,15 +348,15 @@
       "malayalam": "മുരിങ്ങക്ക",
       "category": "Daily Vegetables",
       "keywords": "drumstick muringakka",
-      "wholesale": 150,
+      "wholesale": 160,
       "retail_low": 79,
       "retail_high": 94,
       "avoid_above": 116,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 150,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": 6.7,
+      "trend": "up"
     },
     {
       "id": "ivy_gourd",
@@ -411,15 +412,15 @@
       "malayalam": "കപ്പ / മരച്ചീനി",
       "category": "Kerala Specials",
       "keywords": "tapioca kappa cassava maricheeni",
-      "wholesale": 38,
+      "wholesale": 35,
       "retail_low": 38,
       "retail_high": 45,
       "avoid_above": 55,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 38,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": -7.9,
+      "trend": "down"
     },
     {
       "id": "koorkka",
@@ -443,15 +444,15 @@
       "malayalam": "ചേന",
       "category": "Kerala Specials",
       "keywords": "elephant yam chena suran",
-      "wholesale": 40,
+      "wholesale": 50,
       "retail_low": 43,
       "retail_high": 51,
       "avoid_above": 64,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 40,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": 25.0,
+      "trend": "up"
     },
     {
       "id": "colocasia",
@@ -459,15 +460,15 @@
       "malayalam": "ചേമ്പ്",
       "category": "Kerala Specials",
       "keywords": "colocasia taro chembu arbi",
-      "wholesale": 70,
+      "wholesale": 75,
       "retail_low": 20,
       "retail_high": 24,
       "avoid_above": 29,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 70,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": 7.1,
+      "trend": "up"
     },
     {
       "id": "sweet_potato",
@@ -507,15 +508,15 @@
       "malayalam": "ഏത്തക്ക / നേന്ത്രക്കായ",
       "category": "Kerala Specials",
       "keywords": "raw banana plantain ethakka nenthrakaya vazhakka",
-      "wholesale": 65,
+      "wholesale": 60,
       "retail_low": 10,
       "retail_high": 12,
       "avoid_above": 16,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 65,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": -7.7,
+      "trend": "down"
     },
     {
       "id": "banana_flower",
@@ -587,15 +588,15 @@
       "malayalam": "ചീര",
       "category": "Leafy Greens",
       "keywords": "spinach cheera amaranth",
-      "wholesale": 42,
+      "wholesale": 40,
       "retail_low": 7,
       "retail_high": 9,
       "avoid_above": 11,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 42,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": -4.8,
+      "trend": "down"
     },
     {
       "id": "curry_leaves",

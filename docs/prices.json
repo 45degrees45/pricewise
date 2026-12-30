@@ -1,6 +1,6 @@
 {
-  "updated": "29 Dec 2026",
-  "updated_iso": "2026-12-29T14:02:08.963330+05:30",
+  "updated": "30 Dec 2026",
+  "updated_iso": "2026-12-30T13:36:26.787898+05:30",
   "sources": [
     "VFPCK",
     "todaypricerates"
@@ -12,14 +12,14 @@
       "malayalam": "തക്കാളി",
       "category": "Daily Vegetables",
       "keywords": "tomato takkali",
-      "wholesale": 45,
+      "wholesale": 40,
       "retail_low": 27,
       "retail_high": 32,
       "avoid_above": 40,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 46,
-      "change_pct": -2.2,
+      "prev_wholesale": 45,
+      "change_pct": -11.1,
       "trend": "down"
     },
     {
@@ -82,9 +82,9 @@
       "avoid_above": 95,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 80,
-      "change_pct": -7.5,
-      "trend": "down"
+      "prev_wholesale": 74,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "cucumber",
@@ -172,15 +172,15 @@
       "malayalam": "പടവലങ്ങ",
       "category": "Daily Vegetables",
       "keywords": "snake gourd padavalanga",
-      "wholesale": 44,
+      "wholesale": 38,
       "retail_low": 34,
       "retail_high": 40,
       "avoid_above": 50,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 44,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": -13.6,
+      "trend": "down"
     },
     {
       "id": "bottle_gourd",
@@ -508,15 +508,15 @@
       "malayalam": "ഏത്തക്ക / നേന്ത്രക്കായ",
       "category": "Kerala Specials",
       "keywords": "raw banana plantain ethakka nenthrakaya vazhakka",
-      "wholesale": 60,
+      "wholesale": 70,
       "retail_low": 10,
       "retail_high": 12,
       "avoid_above": 16,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 60,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": 16.7,
+      "trend": "up"
     },
     {
       "id": "banana_flower",

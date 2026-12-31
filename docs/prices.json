@@ -1,8 +1,7 @@
 {
-  "updated": "30 Dec 2026",
-  "updated_iso": "2026-12-30T13:36:26.787898+05:30",
+  "updated": "31 Dec 2026",
+  "updated_iso": "2026-12-31T13:38:10.281878+05:30",
   "sources": [
-    "VFPCK",
     "todaypricerates"
   ],
   "items": [
@@ -18,9 +17,9 @@
       "avoid_above": 40,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 45,
-      "change_pct": -11.1,
-      "trend": "down"
+      "prev_wholesale": 40,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "onion_big",
@@ -178,9 +177,9 @@
       "avoid_above": 50,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 44,
-      "change_pct": -13.6,
-      "trend": "down"
+      "prev_wholesale": 38,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "bottle_gourd",
@@ -514,9 +513,9 @@
       "avoid_above": 16,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 60,
-      "change_pct": 16.7,
-      "trend": "up"
+      "prev_wholesale": 70,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "banana_flower",

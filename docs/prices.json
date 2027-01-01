@@ -1,7 +1,8 @@
 {
-  "updated": "31 Dec 2026",
-  "updated_iso": "2026-12-31T13:38:10.281878+05:30",
+  "updated": "1 Jan 2027",
+  "updated_iso": "2027-01-01T14:07:24.614855+05:30",
   "sources": [
+    "VFPCK",
     "todaypricerates"
   ],
   "items": [
@@ -171,15 +172,15 @@
       "malayalam": "പടവലങ്ങ",
       "category": "Daily Vegetables",
       "keywords": "snake gourd padavalanga",
-      "wholesale": 38,
+      "wholesale": 34,
       "retail_low": 34,
       "retail_high": 40,
       "avoid_above": 50,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 38,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": -10.5,
+      "trend": "down"
     },
     {
       "id": "bottle_gourd",
@@ -235,15 +236,15 @@
       "malayalam": "മത്തൻ",
       "category": "Daily Vegetables",
       "keywords": "pumpkin mathan",
-      "wholesale": 35,
+      "wholesale": 40,
       "retail_low": 24,
       "retail_high": 29,
       "avoid_above": 36,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 35,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": 14.3,
+      "trend": "up"
     },
     {
       "id": "cabbage",
@@ -539,15 +540,15 @@
       "malayalam": "പയർ",
       "category": "Kerala Specials",
       "keywords": "cowpea long beans payar thatta",
-      "wholesale": 50,
+      "wholesale": 45,
       "retail_low": 65,
       "retail_high": 75,
       "avoid_above": 90,
       "unit": "kg",
       "note": null,
       "prev_wholesale": 50,
-      "change_pct": 0.0,
-      "trend": "same"
+      "change_pct": -10.0,
+      "trend": "down"
     },
     {
       "id": "kudampuli",

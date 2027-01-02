@@ -1,6 +1,6 @@
 {
-  "updated": "1 Jan 2027",
-  "updated_iso": "2027-01-01T14:07:24.614855+05:30",
+  "updated": "2 Jan 2027",
+  "updated_iso": "2027-01-02T13:27:15.749454+05:30",
   "sources": [
     "VFPCK",
     "todaypricerates"
@@ -178,9 +178,9 @@
       "avoid_above": 50,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 38,
-      "change_pct": -10.5,
-      "trend": "down"
+      "prev_wholesale": 34,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "bottle_gourd",
@@ -242,9 +242,9 @@
       "avoid_above": 36,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 35,
-      "change_pct": 14.3,
-      "trend": "up"
+      "prev_wholesale": 40,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "cabbage",
@@ -546,9 +546,9 @@
       "avoid_above": 90,
       "unit": "kg",
       "note": null,
-      "prev_wholesale": 50,
-      "change_pct": -10.0,
-      "trend": "down"
+      "prev_wholesale": 45,
+      "change_pct": 0.0,
+      "trend": "same"
     },
     {
       "id": "kudampuli",
